@@ -16,19 +16,19 @@ Download the deamon linux wallet file and upload it using SCP/Filezilla.
 
 Extract the tar file using the following command.
 
-tar -xzvf steneum-daemon-linux.tar.gz
+tar -xzvf bitrupiah-daemon-linux.tar.gz
 
 **Install the daemon.**
 
-chmod +x yourcoind
-sudo mv yourcoind /usr/bin/
+chmod +x bitrupiahd
+sudo mv bitrupiahd /usr/bin/
 
 Create the config file.
 
-mkdir $HOME/.steneum
-vi $HOME/.steneum/steneum.conf
+mkdir $HOME/.bitrupiah
+vi $HOME/.bitrupiah/bitrupiah.conf
 
-Paste the following lines in steneum.conf.
+Paste the following lines in bitrupiah.conf.
 
 rpcuser=rpc_user
 rpcpassword=12345678qwertyuio
@@ -40,4 +40,4 @@ daemon=1
 
 **Start your node with the following command.**
 
-steneumd
+bitrupiahd
