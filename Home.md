@@ -1,1 +1,1 @@
-Welcome to the bitrupiah wiki!
+Welcome to the Bitrupiah Wiki!
